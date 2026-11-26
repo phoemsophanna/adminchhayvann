@@ -145,7 +145,7 @@ const TableContainer = ({
 				sortBy: [
 					{
 						id: "id",
-						desc: true,
+						desc: false,
 					},
 				],
 			},
